@@ -1,0 +1,55 @@
+.shop-item {
+  width: 310px;
+  list-style: none;
+}
+
+.shop-item .pic img {
+  width: 100%;
+  display: block;
+}
+
+.shop-item .text {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 20px 10px;
+}
+
+.shop-item .text .item-title {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.shop-item .text .item-title span {
+  flex: 1;
+  margin-right: 15px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  word-break: break-all;
+}
+
+.shop-item .text .item-title .icon {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.shop-item .text .item-title .icon i {
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+}
+
+.shop-item .text p .discount {
+  color: #fa5252;
+  font-weight: bold;
+  margin-right: 5px;
+}

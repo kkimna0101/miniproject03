@@ -1,0 +1,139 @@
+.search-filter-wrapper {
+    width: 100%;
+}
+
+.search-main-area {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.search-input-container {
+    display: inline-flex;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    width: 100%;
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+
+.search-input-container input {
+    border: none;
+    width: 100%;
+    padding: 12px 0;
+    font-size: 26px;
+    font-weight: 700;
+    outline: none;
+    font-family: 'pretendard';
+}
+
+.main-search-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    color: #333;
+}
+
+.recommend-hashes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-size: 14px;
+    color: #999;
+}
+
+.filter-grid-table {
+    border-top: 1px solid #333;
+    border-bottom: 1px solid #333;
+}
+
+.grid-row {
+    display: flex;
+    border-bottom: 1px solid #eee;
+}
+
+.grid-row:last-child {
+    border-bottom: none;
+}
+
+.grid-label {
+    width: 180px;
+    background-color: #f4f4f4;
+    padding: 22px 30px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #444;
+    display: flex;
+    align-items: center;
+}
+
+.grid-content {
+    flex: 1;
+    padding: 10px 40px;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #888;
+}
+
+.grid-content span {
+    cursor: pointer;
+}
+
+.grid-content span.active {
+    color: #222;
+    font-weight: 700;
+}
+
+.grid-content span.disabled {
+    color: #ddd;
+    cursor: default;
+}
+
+.price-input-wrapper,
+.inner-search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.category-list,
+.benefit-tags {
+    display: flex;
+    gap: 30px;
+}
+
+.price-input-wrapper input,
+.inner-search-box input {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    width: 145px;
+    font-size: 13px;
+    outline: none;
+}
+
+.tilde {
+    margin: 0 8px;
+    color: #999;
+}
+
+.grid-search-icon-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    color: #333;
+}
+
+.grid-search-icon-btn:hover {
+    color: #000;
+}
+
+.inner-search-box {
+    display: flex;
+    align-items: center;
+}

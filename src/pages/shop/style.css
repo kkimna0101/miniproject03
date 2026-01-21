@@ -1,0 +1,45 @@
+.shop {
+    width: 100%;
+   
+}
+.shop .shop-inner {
+    width: 1600px;
+    margin: auto;
+}
+.shop .shop-inner span {
+    font-family: 'Montserrat';
+    font-size: 20px;
+    font-weight: 500;
+}
+.shop .shop-inner .shop-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #dfbeb7f2;
+}
+.shop .shop-inner .shop-title h2 {
+    font-family: 'Montserrat';
+    font-size: 40px;
+    font-weight: 700;
+}
+.shop .shop-inner .shop-title .shop-sort {
+    display: flex;
+    gap: 17px;
+    align-items: center;
+}
+.shop .shop-inner .shop-title .shop-sort li {
+    cursor: pointer;
+    color: #999;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.shop-sort li:hover {
+    color: #666;
+}
+
+.shop-sort li.on {
+    color: #222;
+    font-weight: 700;
+}

@@ -1,0 +1,25 @@
+.menu {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    width: 600px;
+    border-radius: 40px;
+    background: #fbf4f0;
+    margin: auto;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    padding: 4px 0;
+}
+.menu li {
+    padding: 8px 30px;
+    font-size: 18px;
+    color: #55726d;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.menu li.on {
+    font-weight: 600;
+    background: #eed8d4f2;
+    border-radius: 40px;
+}

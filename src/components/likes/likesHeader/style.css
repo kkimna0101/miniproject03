@@ -1,0 +1,45 @@
+.likes-title {
+  width: 1600px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #dfbeb7f2;
+  margin-top: 60px;
+}
+.likes-title h2 {
+  font-family: "pretendard";
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.likes-inner {
+  width: 1430px;
+  margin: auto;
+}
+.likes-header {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: 15px;
+}
+
+.likes-inner .likes-header .total-count {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+.likes-inner .likes-header .header-buttons button {
+  background: none;
+  border: none;
+  font-family: "pretendard";
+  font-size: 15px;
+  color: #55726d;
+  cursor: pointer;
+  margin-left: 20px;
+  position: relative;
+  padding-bottom: 3px;
+  /* border-bottom: 1px solid #55726d; */
+}

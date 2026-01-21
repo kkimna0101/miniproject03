@@ -1,0 +1,68 @@
+.footer {
+    margin-top: 194px;
+    background-color: #fbf4f0;
+    padding: 60px 0 80px 0;
+    color: #555;
+    font-size: 13px;
+}
+
+.footer .inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.footer-sns {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.sns-icon {
+    font-size: 24px;
+    color: #55726d;
+    cursor: pointer;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer li,
+.footer p {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.footer h3 {
+    font-size: 15px;
+    font-weight: 800;
+    color: #55726d;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+.footer-company {
+    flex: 2;
+}
+
+.company-info li {
+    font-size: 12px;
+    color: #666;
+}
+
+.footer-nav,
+.footer-info,
+.footer-contact {
+    flex: 1;
+}
+
+.footer-contact .tel {
+    font-size: 24px;
+    font-weight: 700;
+    color: #55726d;
+    margin-bottom: 15px;
+}

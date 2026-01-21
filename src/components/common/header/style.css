@@ -1,0 +1,42 @@
+#header {
+    width: 100%;
+}
+
+#header .inner {
+    width: 1600px;
+    margin: auto;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#header h1 img {
+    width: 200px;
+}
+
+.nav .gnb {
+    display: flex;
+    gap: 60px;
+    font-family: 'Gentium Book Plus', serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.nav .gnb li {
+    font-size: 20px;
+    color: #55726d;
+    cursor: pointer;
+}
+.nav .gnb li a {
+    color: #55726d;
+}
+
+.icon {
+    display: flex;
+    gap: 10px;
+}
+.icon i {
+    font-size: 24px;
+    color: #55726d;
+    cursor: pointer;
+}
